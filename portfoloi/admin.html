@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Admin — Portfolio (Local)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body class="bg-black text-slate-100 min-h-screen">
+    <div class="max-w-3xl mx-auto p-6">
+      <header class="flex items-center justify-between mb-6">
+        <h1 class="text-2xl font-bold">Admin panel (local)</h1>
+        <a class="text-cyan-300 hover:underline" href="index.html">Back to site</a>
+      </header>
+
+      <form id="admin-form" class="card-glass p-6 rounded-xl shadow">
+        <label class="block mb-2 font-medium text-slate-200">Name</label>
+        <input id="field-name" class="w-full border border-slate-800 bg-transparent px-3 py-2 rounded mb-4 text-slate-100" placeholder="Rama Gaikwad">
+
+        <label class="block mb-2 font-medium text-slate-200">Summary</label>
+        <textarea id="field-summary" class="w-full border border-slate-800 bg-transparent px-3 py-2 rounded mb-4 text-slate-100" rows="4" placeholder="Short summary about you"></textarea>
+
+        <label class="block mb-2 font-medium text-slate-200">Skills (comma separated)</label>
+        <input id="field-skills" class="w-full border border-slate-800 bg-transparent px-3 py-2 rounded mb-4 text-slate-100" placeholder="Web dev, Coder, JavaScript">
+
+        <label class="block mb-2 font-medium text-slate-200">Profile Image</label>
+        <input id="field-image" type="file" accept="image/*" class="mb-3">
+        <div id="img-preview" class="mb-4"></div>
+
+        <div class="flex gap-3">
+          <button id="save-btn" type="button" class="btn-primary bg-gradient-to-r from-purple-600 to-cyan-500 text-white px-4 py-2 rounded">Save</button>
+          <button id="reset-btn" type="button" class="bg-red-700 text-white px-4 py-2 rounded">Reset to defaults</button>
+        </div>
+      </form>
+
+      <section class="mt-6 text-sm text-slate-600">Saved to your browser's <code class="bg-slate-100 px-1 rounded">localStorage</code>. This demo is fully client-side.</section>
+    </div>
+
+    <script src="js/admin.js"></script>
+  </body>
+</html>

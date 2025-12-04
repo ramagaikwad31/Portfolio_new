@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Rama Gaikwad — Portfolio</title>
+    <meta name="description" content="Portfolio of Rama Gaikwad — Web Developer & Coder" />
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body class="bg-black text-slate-100 antialiased">
+    <header class="max-w-6xl mx-auto p-6 flex items-center justify-between">
+      <div class="flex items-center gap-4">
+        <div class="w-12 h-12 rounded-full bg-gradient-to-br from-purple-500 to-cyan-400 flex items-center justify-center text-white font-bold">RG</div>
+        <div>
+          <h1 class="text-xl font-semibold tracking-tight">Rama Gaikwad</h1>
+          <div class="text-xs text-slate-400">Web Developer • Coder • MSc (pursuing)</div>
+        </div>
+      </div>
+      <nav class="space-x-4 text-sm">
+        <a class="text-slate-300 hover:text-white" href="#about">About</a>
+        <a class="text-slate-300 hover:text-white" href="#skills">Skills</a>
+        <a class="text-slate-300 hover:text-white" href="#projects">Projects</a>
+        <a class="text-slate-300 hover:text-white" href="#contact">Contact</a>
+        <a class="ml-2 inline-block bg-slate-800/60 px-3 py-1 rounded text-sky-400 hover:bg-slate-700" href="admin.html">Admin</a>
+      </nav>
+    </header>
+
+    <main class="max-w-6xl mx-auto p-6">
+      <!-- Hero -->
+      <section id="hero" class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center mb-16">
+        <div class="md:col-span-2">
+          <h2 id="hero-name" class="text-5xl font-extrabold mb-4 leading-tight">Rama Gaikwad</h2>
+          <p id="hero-summary" class="text-slate-300 text-lg leading-relaxed max-w-3xl">Loading summary…</p>
+
+          <div class="mt-8 flex flex-wrap gap-3" id="skills-container">
+            <!-- skill badges rendered here -->
+          </div>
+
+          <div class="mt-8 flex gap-3">
+            <a href="#projects" class="inline-flex items-center gap-2 bg-gradient-to-r from-purple-600 to-cyan-500 text-white px-5 py-3 rounded-lg shadow-lg hover:scale-105 transform transition">See my projects</a>
+            <a href="#contact" class="inline-flex items-center gap-2 border border-slate-800 text-slate-200 px-5 py-3 rounded-lg hover:bg-slate-900 transition">Contact me</a>
+          </div>
+        </div>
+
+        <div class="flex justify-center md:justify-end">
+          <div class="w-60 h-60 rounded-3xl overflow-hidden ring-2 ring-slate-800 shadow-2xl bg-gradient-to-br from-slate-800 via-gray-800 to-black flex items-center justify-center">
+            <img id="profile-image" src="" alt="Profile image" class="w-full h-full object-cover">
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section id="about" class="mb-12">
+        <h3 class="text-3xl font-bold mb-4">About Me</h3>
+        <div class="prose prose-invert max-w-none text-slate-300">
+          <p><strong>Rama Gaikwad</strong> — recent BCS graduate currently pursuing MSc in Computer Science. I build accessible, beautiful web experiences using modern tools. I enjoy turning ideas into working products, learning new techniques, and collaborating with teams to deliver clean, maintainable code.</p>
+          <p>My work focuses on front-end development, UI/UX polish, and JavaScript-driven interactivity. I created a Trip Planning Website project that demonstrates responsive design, client-side state management and animation techniques.</p>
+          <p>I code in HTML, CSS, JavaScript and use Tailwind CSS for rapid, consistent styling. I'm also exploring backend systems as part of my MSc.</p>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section id="skills" class="mb-12">
+        <h3 class="text-3xl font-bold mb-4">Skills</h3>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="bg-slate-900/60 border border-slate-800 rounded-xl p-5">
+            <h4 class="font-semibold text-lg">Front-end</h4>
+            <p class="text-slate-400 text-sm mt-2">HTML, CSS, Tailwind, responsive layouts, accessible UI</p>
+            <div class="mt-4 space-y-3">
+              <div class="w-full bg-slate-800 rounded-full h-3 overflow-hidden"><div style="width:92%" class="h-3 bg-gradient-to-r from-purple-500 to-cyan-400"></div></div>
+              <div class="w-full bg-slate-800 rounded-full h-3 overflow-hidden"><div style="width:88%" class="h-3 bg-gradient-to-r from-pink-500 to-orange-400"></div></div>
+            </div>
+          </div>
+
+          <div class="bg-slate-900/60 border border-slate-800 rounded-xl p-5">
+            <h4 class="font-semibold text-lg">Programming</h4>
+            <p class="text-slate-400 text-sm mt-2">JavaScript, ES6+, problem solving, algorithms</p>
+            <div class="mt-4 space-y-3">
+              <div class="w-full bg-slate-800 rounded-full h-3 overflow-hidden"><div style="width:85%" class="h-3 bg-gradient-to-r from-emerald-400 to-green-500"></div></div>
+              <div class="w-full bg-slate-800 rounded-full h-3 overflow-hidden"><div style="width:80%" class="h-3 bg-gradient-to-r from-yellow-400 to-amber-500"></div></div>
+            </div>
+          </div>
+
+          <div class="bg-slate-900/60 border border-slate-800 rounded-xl p-5">
+            <h4 class="font-semibold text-lg">Tools</h4>
+            <p class="text-slate-400 text-sm mt-2">Git, VS Code, Chrome DevTools, Tailwind</p>
+            <div class="mt-4 space-y-3">
+              <div class="w-full bg-slate-800 rounded-full h-3 overflow-hidden"><div style="width:82%" class="h-3 bg-gradient-to-r from-sky-400 to-indigo-500"></div></div>
+              <div class="w-full bg-slate-800 rounded-full h-3 overflow-hidden"><div style="width:75%" class="h-3 bg-gradient-to-r from-cyan-400 to-blue-500"></div></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section id="projects" class="mb-12">
+        <h3 class="text-3xl font-bold mb-6">Projects</h3>
+        <div id="projects-container" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <!-- Project cards will be rendered here by js/app.js -->
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="mb-20">
+        <h3 class="text-3xl font-bold mb-4">Contact</h3>
+        <p class="text-slate-300">Interested in collaborating or want to see the code? Reach out on email: <a class="text-cyan-300 hover:underline" href="mailto:rama@example.com">rama@example.com</a> (replace with your real email in settings).</p>
+      </section>
+    </main>
+
+    <footer class="max-w-6xl mx-auto p-6 text-sm text-slate-400 flex justify-between items-center">
+      <div>© <span id="footer-year"></span> Rama Gaikwad</div>
+      <div class="text-slate-500">Built with HTML, JS & Tailwind</div>
+    </footer>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>
